@@ -1,0 +1,16 @@
+server:
+  port: 8081
+
+spring:
+  application:
+    name: auth-service
+
+banking:
+  jwt:
+    secret: ${JWT_SECRET:change-me-in-production-please-use-secrets-manager}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,prometheus
